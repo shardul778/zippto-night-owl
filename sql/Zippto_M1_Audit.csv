@@ -1,0 +1,10 @@
+﻿step_no,action_taken,before_n,affected_n,after_n
+3,Missing customer or assignment: test rows only,340249,917,340249
+3,Missing minutes: keep non-deliveries,340249,18921,340249
+3,Missing promo: kept as NULL,340249,280899,340249
+4,Standardise city from store,340249,102359,340249
+5,Convert UTC to IST,340249,102224,340249
+6,Collapse normalized duplicates,340249,3702,336547
+7,Exclude tests,336547,900,335647
+8,Exclude cancellations,335647,8661,326986
+9,Link refunds to purchases,326986,10005,316981
